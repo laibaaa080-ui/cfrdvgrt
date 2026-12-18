@@ -1,27 +1,302 @@
  
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My First Website</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Creative Studio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080b18;
+    color: white;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: #10152a;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #a78bfa;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #a78bfa;
+}
+
+/* Hero */
+.hero {
+    min-height: 550px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px 20px;
+    background:
+    radial-gradient(circle at top, #35205e, #080b18 65%);
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #a78bfa;
+}
+
+.hero p {
+    color: #c4c4d4;
+    font-size: 18px;
+    line-height: 1.7;
+    max-width: 600px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    background: #8b5cf6;
+    color: white;
+    padding: 15px 32px;
+    border-radius: 30px;
+    text-decoration: none;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #a78bfa;
+    transform: translateY(-4px);
+}
+
+/* About */
+.about {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.heading {
+    font-size: 35px;
+    margin-bottom: 20px;
+    color: #a78bfa;
+}
+
+.about p {
+    max-width: 650px;
+    margin: auto;
+    color: #c4c4d4;
+    line-height: 1.8;
+}
+
+/* Services */
+.services {
+    padding: 70px 8%;
+    text-align: center;
+    background: #10152a;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.card {
+    background: #1b2140;
+    padding: 35px 25px;
+    width: 280px;
+    border-radius: 18px;
+    border: 1px solid #34305b;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border-color: #a78bfa;
+}
+
+.card .emoji {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    color: #a78bfa;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #c4c4d4;
+    line-height: 1.7;
+}
+
+/* Contact */
+.contact {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.contact p {
+    color: #c4c4d4;
+    margin: 20px 0 30px;
+}
+
+/* Footer */
+footer {
+    background: #10152a;
+    text-align: center;
+    padding: 25px;
+    color: #aaa;
+}
+
+/* Mobile */
+@media(max-width: 600px) {
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .heading {
+        font-size: 29px;
+    }
+}
+</style>
 </head>
+
 <body>
 
-    <h1>Welcome to My Website!</h1>
+<!-- Navbar -->
+<nav>
+    <div class="logo">Creative.</div>
 
-    <h2>About Me</h2>
-    <p>I am learning web development.</p>
+    <div>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
 
-    <h2>My Skills</h2>
-    <ul>
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>JavaScript</li>
-    </ul>
+<!-- Hero Section -->
+<section class="hero" id="home">
 
-    <h2>Contact Me</h2>
-    <p>Email: example@gmail.com</p>
+    <h1>Build Your <span>Dream</span></h1>
 
-    <button>Click Me</button>
+    <p>
+        Welcome to our creative world.
+        Explore modern technology, creative ideas
+        and beautiful digital experiences.
+    </p>
+
+    <a href="#services" class="btn">Explore Now →</a>
+
+</section>
+
+<!-- About Section -->
+<section class="about" id="about">
+
+    <h2 class="heading">About Us</h2>
+
+    <p>
+        We believe that every great idea deserves
+        a beautiful design. Our goal is to create
+        amazing digital experiences with creativity,
+        passion and technology.
+    </p>
+
+</section>
+
+<!-- Services -->
+<section class="services" id="services">
+
+    <h2 class="heading">Our Services</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="emoji">🎨</div>
+            <h3>Web Design</h3>
+            <p>
+                Beautiful and modern designs
+                for your dream website.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">💻</div>
+            <h3>Development</h3>
+            <p>
+                Responsive and professional
+                website development.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🚀</div>
+            <h3>Innovation</h3>
+            <p>
+                Turning creative ideas into
+                amazing digital solutions.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Contact -->
+<section class="contact" id="contact">
+
+    <h2 class="heading">Let's Connect!</h2>
+
+    <p>
+        Have an idea? Let's create something amazing together.
+    </p>
+
+    <a href="mailto:example@gmail.com" class="btn">
+        Contact Us
+    </a>
+
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 Creative Studio. All Rights Reserved.</p>
+</footer>
 
 </body>
 </html>
